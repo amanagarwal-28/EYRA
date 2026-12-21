@@ -17,7 +17,7 @@ export function PageHeader({
     <div className="max-w-screen-xl mx-auto px-6 lg:px-10 pt-10 lg:pt-14">
       <div className={centered ? "max-w-[720px] mx-auto text-center" : "max-w-[640px]"}>
         {eyebrow && (
-          <p className="font-sans font-normal text-[0.7rem] tracking-[0.28em] uppercase text-[#909090] mb-4">
+          <p className="font-sans font-normal text-[0.7rem] tracking-[0.28em] uppercase text-[#6F6F6F] mb-4">
             {eyebrow}
           </p>
         )}

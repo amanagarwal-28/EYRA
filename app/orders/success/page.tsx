@@ -34,7 +34,7 @@ export default async function OrderSuccessPage({
   if (!orderId) {
     return (
       <div className="max-w-screen-xl mx-auto px-6 py-24 flex flex-col items-center gap-6 text-center">
-        <p className="font-sans font-normal text-[18px] text-[#909090]">
+        <p className="font-sans font-normal text-[18px] text-[#6F6F6F]">
           No order found. Please check your inbox for a confirmation.
         </p>
         <Link
@@ -84,14 +84,14 @@ export default async function OrderSuccessPage({
       {/* Order details card */}
       <div className="w-full max-w-[440px] flex flex-col gap-4 px-8 py-6 bg-[#F7F7F7] rounded-2xl text-left">
         <div className="flex flex-col gap-1">
-          <span className="font-sans font-normal text-[12px] text-[#909090] uppercase tracking-wide">Order ID</span>
+          <span className="font-sans font-normal text-[12px] text-[#6F6F6F] uppercase tracking-wide">Order ID</span>
           <span className="font-sans font-medium text-[18px] text-black tracking-wide">{orderId}</span>
         </div>
 
         <div className="h-px bg-[#E8E8E8]" />
 
         <div className="flex flex-col gap-1">
-          <span className="font-sans font-normal text-[12px] text-[#909090] uppercase tracking-wide">Payment</span>
+          <span className="font-sans font-normal text-[12px] text-[#6F6F6F] uppercase tracking-wide">Payment</span>
           <span className="font-sans font-medium text-[15px] text-black">
             {isWalletOnly
               ? "Paid with wallet credit"
@@ -105,7 +105,7 @@ export default async function OrderSuccessPage({
           <>
             <div className="h-px bg-[#E8E8E8]" />
             <div className="flex flex-col gap-1">
-              <span className="font-sans font-normal text-[12px] text-[#909090] uppercase tracking-wide">
+              <span className="font-sans font-normal text-[12px] text-[#6F6F6F] uppercase tracking-wide">
                 Wallet credit used
               </span>
               <span className="font-sans font-medium text-[15px] text-black">
@@ -119,7 +119,7 @@ export default async function OrderSuccessPage({
           <>
             <div className="h-px bg-[#E8E8E8]" />
             <div className="flex flex-col gap-1">
-              <span className="font-sans font-normal text-[12px] text-[#909090] uppercase tracking-wide">
+              <span className="font-sans font-normal text-[12px] text-[#6F6F6F] uppercase tracking-wide">
                 Transaction ID
               </span>
               <span className="font-sans font-normal text-[13px] text-[#626262] break-all">
@@ -133,7 +133,7 @@ export default async function OrderSuccessPage({
           <>
             <div className="h-px bg-[#E8E8E8]" />
             <div className="flex flex-col gap-1">
-              <span className="font-sans font-normal text-[12px] text-[#909090] uppercase tracking-wide">
+              <span className="font-sans font-normal text-[12px] text-[#6F6F6F] uppercase tracking-wide">
                 Tracking Number (AWB)
               </span>
               <span className="font-sans font-medium text-[15px] text-black tracking-wider">

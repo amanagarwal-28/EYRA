@@ -68,7 +68,7 @@ export function WalletView({
     <div className="max-w-screen-lg mx-auto px-6 lg:px-10 py-12">
       {/* Header */}
       <div className="mb-8">
-        <p className="font-sans font-light tracking-[0.3em] uppercase text-[0.78rem] text-[#909090] mb-1">
+        <p className="font-sans font-light tracking-[0.3em] uppercase text-[0.78rem] text-[#6F6F6F] mb-1">
           Account
         </p>
         <h1 className="font-sans font-medium text-[26px] text-black">Wallet</h1>
@@ -159,7 +159,7 @@ export function WalletView({
               </svg>
             </div>
             <p className="font-sans font-medium text-[16px] text-black">No wallet activity yet</p>
-            <p className="font-sans font-normal text-[13px] text-[#909090] max-w-sm">
+            <p className="font-sans font-normal text-[13px] text-[#6F6F6F] max-w-sm">
               When a return or exchange is approved, your credit and every time you use it will show up here.
             </p>
           </div>
@@ -183,7 +183,7 @@ export function WalletView({
                   </span>
                   <div className="flex-1 min-w-0">
                     <p className="font-sans font-medium text-[14px] text-black">{describe(t)}</p>
-                    <p className="font-sans font-normal text-[12px] text-[#909090] break-words">
+                    <p className="font-sans font-normal text-[12px] text-[#6F6F6F] break-words">
                       {formatDate(t.createdAt)}
                       {validity(t) ? ` · ${validity(t)}` : ""}
                       {t.note ? ` · ${t.note}` : ""}
@@ -201,7 +201,7 @@ export function WalletView({
                     <p className={`font-sans font-semibold text-[15px] ${added ? "text-[#3D7A1A]" : t.type === "expired" ? "text-[#B26B00]" : "text-black"}`}>
                       {added ? "+" : "−"}{formatRupees(t.amount)}
                     </p>
-                    <p className="font-sans font-normal text-[11px] text-[#909090]">
+                    <p className="font-sans font-normal text-[11px] text-[#6F6F6F]">
                       Balance {formatRupees(t.balanceAfter)}
                     </p>
                   </div>

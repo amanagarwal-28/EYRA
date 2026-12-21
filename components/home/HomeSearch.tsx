@@ -26,7 +26,7 @@ export function HomeSearch() {
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder="Search rings, chains, anklets…"
-        aria-label="Search products"
+        aria-label="Search the shop"
         className="min-w-0 flex-1 bg-transparent font-sans text-[13px] text-black placeholder:text-[#909090] focus:outline-none"
       />
       <button

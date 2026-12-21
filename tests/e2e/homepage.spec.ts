@@ -40,6 +40,7 @@ test.describe("product catalogue on the homepage", () => {
 
     const catalogue = page.getByRole("region", { name: /All Products/i });
     expect(await catalogue.locator("article").count()).toBe(productsPageCount);
+    await expect(catalogue.locator("article img:not([aria-hidden])").first()).toHaveAttribute("loading", "lazy");
 
     // Document order: signature collections, then the catalogue, then Most Loved Pieces.
     const order = await page.evaluate(() => {

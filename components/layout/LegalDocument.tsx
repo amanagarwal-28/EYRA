@@ -99,7 +99,7 @@ function Block({ block }: { block: LegalBlock }) {
         <dl className="border border-[#E2E2E2] bg-white divide-y divide-[#EEEEEE]">
           {block.items.map((item) => (
             <div key={item.label} className="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-4">
-              <dt className="font-sans font-normal text-[14px] leading-[25px] text-[#909090]">{item.label}</dt>
+              <dt className="font-sans font-normal text-[14px] leading-[25px] text-[#6F6F6F]">{item.label}</dt>
               <dd className="font-sans font-normal text-[15px] leading-[25px] text-black min-w-0 break-words">
                 {item.value}
               </dd>
@@ -137,7 +137,7 @@ function Block({ block }: { block: LegalBlock }) {
     case "example":
       return (
         <figure className="border border-[#E2E2E2] bg-white">
-          <figcaption className="px-5 pt-4 pb-3 font-sans font-normal text-[0.72rem] tracking-[0.16em] uppercase text-[#909090]">
+          <figcaption className="px-5 pt-4 pb-3 font-sans font-normal text-[0.72rem] tracking-[0.16em] uppercase text-[#6F6F6F]">
             {block.title}
           </figcaption>
           <dl className="px-5">
@@ -205,7 +205,7 @@ export function LegalDocument({
     <>
       <section className="bg-white pb-12 lg:pb-16">
         <PageHeader title={title} standfirst={standfirst} eyebrow={eyebrow} align="center" />
-        <p className="text-center font-sans font-light text-[0.8rem] tracking-[0.04em] text-[#909090] mt-6 px-6">
+        <p className="text-center font-sans font-light text-[0.8rem] tracking-[0.04em] text-[#6F6F6F] mt-6 px-6">
           Last updated {updated}
         </p>
 
@@ -222,7 +222,7 @@ export function LegalDocument({
             >
               {highlights.map((item) => (
                 <li key={item.label} className="bg-ivory px-3 sm:px-6 py-6 sm:py-7 text-center flex flex-col items-center gap-2">
-                  <p className="font-sans font-normal text-[0.64rem] sm:text-[0.68rem] tracking-[0.2em] uppercase text-[#909090]">
+                  <p className="font-sans font-normal text-[0.64rem] sm:text-[0.68rem] tracking-[0.2em] uppercase text-[#6F6F6F]">
                     {item.label}
                   </p>
                   <p className="font-display font-light italic text-[1.6rem] sm:text-[1.9rem] leading-[1.1] text-black">
@@ -273,7 +273,7 @@ export function LegalDocument({
                   className="pt-10 first:pt-0 pb-10 border-b border-[#EEEEEE] last:border-b-0"
                   style={{ scrollMarginTop: "calc(var(--header-offset) + 1.5rem)" }}
                 >
-                  <p className="font-sans font-normal text-[0.7rem] tracking-[0.24em] uppercase text-[#909090] mb-2 tabular-nums">
+                  <p className="font-sans font-normal text-[0.7rem] tracking-[0.24em] uppercase text-[#6F6F6F] mb-2 tabular-nums">
                     {String(i + 1).padStart(2, "0")}
                   </p>
                   <h2 className="font-display font-light italic text-[clamp(1.6rem,3vw,2.1rem)] leading-[1.15] text-black mb-5 [text-wrap:balance]">

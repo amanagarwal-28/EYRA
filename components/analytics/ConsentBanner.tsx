@@ -55,7 +55,7 @@ export function ConsentBanner() {
           page. <Link href="/privacy-policy" className="underline">Privacy Policy</Link>
         </p>
         {current && (
-          <p className="mt-2 font-sans text-[13px] text-[#909090]">
+          <p className="mt-2 font-sans text-[13px] text-[#6F6F6F]">
             Your current choice: {current === "granted" ? "analytics enabled" : "analytics declined"}.
           </p>
         )}

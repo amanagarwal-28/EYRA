@@ -93,7 +93,7 @@ export default function CareersPage() {
                     <h3 className="font-sans font-medium text-[18px] leading-[27px] text-black">
                       {role.title}
                     </h3>
-                    <p className="font-sans font-light text-[14px] leading-[24px] text-[#909090]">
+                    <p className="font-sans font-light text-[14px] leading-[24px] text-[#6F6F6F]">
                       {role.team} · {role.location} · {role.type}
                     </p>
                   </div>

@@ -52,9 +52,9 @@ function NavColumn({
 }) {
   return (
     <div>
-      <h3 className="text-[0.72rem] font-sans font-semibold tracking-[0.18em] uppercase text-white mb-6">
+      <h2 className="text-[0.72rem] font-sans font-semibold tracking-[0.18em] uppercase text-white mb-6">
         {heading}
-      </h3>
+      </h2>
       <ul className="flex flex-col w-full">
         {links.map(({ label, href }) => (
           <li key={label + href} className="border-b border-stone/30 last:border-b-0">
@@ -83,9 +83,9 @@ export function Footer() {
 
           {/* Stay connected */}
           <div>
-            <h3 className="text-[0.72rem] font-sans font-semibold tracking-[0.18em] uppercase text-white mb-6">
+            <h2 className="text-[0.72rem] font-sans font-semibold tracking-[0.18em] uppercase text-white mb-6">
               Stay Connected
-            </h3>
+            </h2>
 
             <p className="text-[0.86rem] font-normal leading-relaxed text-pearl mb-4 tracking-[0.02em]">
               Subscribe for exclusive drops and private sales.

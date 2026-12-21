@@ -9,12 +9,15 @@ import { ValuesSection } from "@/components/home/ValuesSection";
 import { CtaBanner } from "@/components/home/CtaBanner";
 import { NewsletterBanner } from "@/components/home/NewsletterBanner";
 import { canonical } from "@/lib/seo";
+import { organizationSchema, websiteSchema } from "@/lib/structured-data";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = { alternates: canonical("/") };
 
 export default function Home() {
   return (
     <>
+      <JsonLd data={[organizationSchema(), websiteSchema()]} />
       <HeroSection />
       <StatsBar />
       <CollectionsGrid />

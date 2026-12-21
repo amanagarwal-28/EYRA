@@ -142,7 +142,7 @@ function StepIndicator({ current }: { current: CheckoutStep }) {
             <div className="flex flex-col items-center gap-1.5">
               <div
                 className={`w-9 h-9 rounded-full flex items-center justify-center text-[14px] font-medium transition-colors duration-200 font-sans ${
-                  done || active ? "bg-black text-white" : "bg-[#F0F0F0] text-[#AAAAAA]"
+                  done || active ? "bg-black text-white" : "bg-[#F0F0F0] text-[#6F6F6F]"
                 }`}
               >
                 {done ? (
@@ -153,7 +153,7 @@ function StepIndicator({ current }: { current: CheckoutStep }) {
                   num
                 )}
               </div>
-              <span className={`text-[12px] font-sans ${active ? "text-black font-medium" : done ? "text-[#555]" : "text-[#AAAAAA]"}`}>
+              <span className={`text-[12px] font-sans ${active ? "text-black font-medium" : done ? "text-[#555]" : "text-[#6F6F6F]"}`}>
                 {label}
               </span>
             </div>
@@ -212,8 +212,8 @@ function OrderSidebar({ items, totals }: { items: CartItem[]; totals: DisplayTot
             </div>
             <div className="flex-1 min-w-0">
               <p className="font-sans font-normal text-[13px] text-black truncate">{item.product.name}</p>
-              {item.size && <p className="font-sans font-normal text-[11px] text-[#909090]">Size: {item.size}</p>}
-              {item.variantLabel && <p className="font-sans font-normal text-[11px] text-[#909090]">{item.variantLabel}</p>}
+              {item.size && <p className="font-sans font-normal text-[11px] text-[#6F6F6F]">Size: {item.size}</p>}
+              {item.variantLabel && <p className="font-sans font-normal text-[11px] text-[#6F6F6F]">{item.variantLabel}</p>}
               <p className="font-sans font-normal text-[11px] text-[#626262]">Qty: {item.quantity}</p>
             </div>
             <span className="font-sans font-medium text-[13px] text-black flex-shrink-0">
@@ -312,7 +312,7 @@ function ShippingStep({
         {/* Address line 2 */}
         <div>
           <label className="block font-sans font-normal text-[13px] text-[#5D5D5D] mb-1.5">
-            Address Line 2 <span className="text-[#AAAAAA]">(optional)</span>
+            Address Line 2 <span className="text-[#6F6F6F]">(optional)</span>
           </label>
           <input
             type="text" name="addressLine2" value={form.addressLine2}
@@ -393,7 +393,7 @@ function ShippingStep({
             <select
               name="state" value={form.state}
               onChange={onChange} onBlur={onBlur}
-              className={`${inputCls(errors.state, touched.state)} appearance-none pr-10 ${!form.state ? "text-[#909090]" : "text-[#3D3D3D]"}`}
+              className={`${inputCls(errors.state, touched.state)} appearance-none pr-10 ${!form.state ? "text-[#6F6F6F]" : "text-[#3D3D3D]"}`}
             >
               <option value="" disabled>Select state / UT</option>
               {INDIAN_STATES.map((s) => <option key={s} value={s}>{s}</option>)}
@@ -431,7 +431,7 @@ function ShippingStep({
             />
             <span className="font-sans text-[13px] leading-[19px] text-[#5D5D5D]">
               Send me order updates and a review request on WhatsApp at this number.{" "}
-              <span className="text-[#909090]">Optional. Without it we use email only; reply STOP to stop at any time.</span>
+              <span className="text-[#6F6F6F]">Optional. Without it we use email only; reply STOP to stop at any time.</span>
             </span>
           </label>
         </div>
@@ -477,9 +477,9 @@ function ReviewStep({
               <div className="flex-1 min-w-0">
                 <p className="font-sans font-normal text-[15px] text-black">{item.product.name}</p>
                 <div className="flex items-center gap-3 mt-0.5 flex-wrap">
-                  {item.size && <span className="font-sans text-[12px] text-[#909090]">Size: {item.size}</span>}
-                  {item.variantLabel && <span className="font-sans text-[12px] text-[#909090]">{item.variantLabel}</span>}
-                  <span className="font-sans text-[12px] text-[#909090]">Qty: {item.quantity}</span>
+                  {item.size && <span className="font-sans text-[12px] text-[#6F6F6F]">Size: {item.size}</span>}
+                  {item.variantLabel && <span className="font-sans text-[12px] text-[#6F6F6F]">{item.variantLabel}</span>}
+                  <span className="font-sans text-[12px] text-[#6F6F6F]">Qty: {item.quantity}</span>
                 </div>
               </div>
               <div className="flex flex-col items-end flex-shrink-0">
@@ -487,7 +487,7 @@ function ReviewStep({
                   ₹{(item.unitPrice * item.quantity).toLocaleString("en-IN")}
                 </span>
                 {item.originalUnitPrice > item.unitPrice && (
-                  <span className="font-sans text-[12px] text-[#AAAAAA] line-through">
+                  <span className="font-sans text-[12px] text-[#6F6F6F] line-through">
                     ₹{(item.originalUnitPrice * item.quantity).toLocaleString("en-IN")}
                   </span>
                 )}
@@ -828,7 +828,7 @@ function PaymentStep({
         />
         <span className="font-sans text-[13px] leading-[20px] text-[#444]">{CHECKOUT_TERMS_TEXT}</span>
       </label>
-      <p className="-mt-3 px-1 font-sans text-[12px] leading-[18px] text-[#909090]" data-testid="return-terms-note">
+      <p className="-mt-3 px-1 font-sans text-[12px] leading-[18px] text-[#6F6F6F]" data-testid="return-terms-note">
         There is no return fee for a damaged or defective item. The ₹99 fee includes 18% GST.{" "}
         <Link href="/refund-policy" target="_blank" className="text-black underline underline-offset-2">
           Read the full return policy
@@ -877,7 +877,7 @@ function EmptyCartView() {
         <line x1="3" y1="6" x2="21" y2="6" />
         <path d="M16 10a4 4 0 0 1-8 0" />
       </svg>
-      <p className="font-sans font-normal text-[20px] text-[#909090]">Your cart is empty</p>
+      <p className="font-sans font-normal text-[20px] text-[#6F6F6F]">Your cart is empty</p>
       <Link
         href="/products"
         className="px-8 py-[14px] bg-black text-white font-sans font-medium text-[16px] rounded-full hover:bg-[#1a1a1a] transition-colors duration-200"

@@ -14,6 +14,8 @@ import {
 } from "@/config/collections";
 import { getProducts } from "@/lib/medusa";
 import { canonical } from "@/lib/seo";
+import { breadcrumbSchema } from "@/lib/structured-data";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 // Collections are a fixed, known set, so anything outside it is a genuine 404.
 // Without this, Next streams a 200 shell (the root loading.tsx opens a Suspense
@@ -74,6 +76,13 @@ export default async function CollectionPage({
 
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Collections", path: "/collections" },
+          { name: collection.label, path: `/collections/${collection.slug}` },
+        ])}
+      />
       <section className="bg-white">
         <div className="max-w-screen-xl mx-auto px-6 lg:px-10 pt-10 pb-16">
           {/* Heading */}
@@ -107,7 +116,7 @@ export default async function CollectionPage({
             </Link>
           </div>
 
-          <ProductGrid products={products} />
+          <ProductGrid eagerImages={4} heading="Products" products={products} />
         </div>
       </section>
 

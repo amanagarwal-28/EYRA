@@ -6,13 +6,14 @@ import { useRef, useState, type MouseEvent, type TouchEvent } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { useCartDrawer } from "@/store/useCartDrawer";
 import type { Product } from "./types";
+import type { CardImageLoading } from "./cardImageLoading";
 import { useCartStore, useWishlistStore } from "@/store/useStore";
 import { productOfferFor, rupees } from "@/config/offers";
 
 /** A horizontal swipe must travel this far (px) and beat the vertical movement to count. */
 const SWIPE_MIN_PX = 40;
 
-export function ProductCard({ product }: { product: Product }) {
+export function ProductCard({ product, imageLoading = "lazy" }: { product: Product; imageLoading?: CardImageLoading }) {
   const router = useRouter();
   const pathname = usePathname();
   const openBag = useCartDrawer((s) => s.open);
@@ -114,6 +115,8 @@ export function ProductCard({ product }: { product: Product }) {
               src={src}
               alt={i === 0 ? product.name : ""}
               aria-hidden={i === 0 ? undefined : true}
+              loading={i === 0 && imageLoading !== "lazy" ? "eager" : "lazy"}
+              fetchPriority={i === 0 && imageLoading === "high" ? "high" : undefined}
               fill
               className={`object-contain transition-opacity duration-300 ${
                 i === imageIndex ? "opacity-100" : "opacity-0"
@@ -181,7 +184,7 @@ export function ProductCard({ product }: { product: Product }) {
           <span className="font-sans font-medium text-[15px] leading-[22px] text-black">
             {product.hasPriceRange ? "From " : ""}₹{product.price.toLocaleString("en-IN")}
           </span>
-          <span className="font-sans font-normal text-[13px] leading-[20px] text-[#AAAAAA] line-through">
+          <span className="font-sans font-normal text-[13px] leading-[20px] text-[#6F6F6F] line-through">
             ₹{product.originalPrice.toLocaleString("en-IN")}
           </span>
         </div>
@@ -192,7 +195,7 @@ export function ProductCard({ product }: { product: Product }) {
               Get it for {product.hasPriceRange ? "from " : ""}
               <span className="font-medium text-black">{rupees(product.price - productOffer.amount)}</span>
             </span>
-            <span className="whitespace-nowrap text-[#909090]">with {productOffer.code}</span>
+            <span className="whitespace-nowrap text-[#6F6F6F]">with {productOffer.code}</span>
           </p>
         )}
       </div>

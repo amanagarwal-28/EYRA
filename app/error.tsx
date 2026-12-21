@@ -38,7 +38,7 @@ export default function ErrorBoundary({
         <h1 className="font-display font-light italic text-[clamp(1.75rem,3vw,2.5rem)] text-black">
           Something Went Wrong
         </h1>
-        <p className="font-sans font-normal text-[16px] text-[#909090] max-w-[420px]">
+        <p className="font-sans font-normal text-[16px] text-[#6F6F6F] max-w-[420px]">
           An unexpected error occurred. Please try again, or contact support if the problem persists.
         </p>
       </div>

@@ -56,7 +56,7 @@ export default function CancellationBanner({ summary, eta, validMonths }: Props)
               {line}
             </p>
           ))}
-          <p className="mt-2 font-sans text-[12px] text-[#909090]">
+          <p className="mt-2 font-sans text-[12px] text-[#6F6F6F]">
             Reason: {cancelReasonLabel(summary.reason)}
           </p>
           {toWallet && (

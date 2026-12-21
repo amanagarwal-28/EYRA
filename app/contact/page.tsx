@@ -54,7 +54,7 @@ function Channel({
 }) {
   return (
     <div id={id} className="bg-white border border-[#E2E2E2] p-6 flex flex-col gap-3" style={{ scrollMarginTop: "calc(var(--header-offset) + 1rem)" }}>
-      <p className="font-sans font-normal text-[0.68rem] tracking-[0.24em] uppercase text-[#909090]">{label}</p>
+      <p className="font-sans font-normal text-[0.68rem] tracking-[0.24em] uppercase text-[#6F6F6F]">{label}</p>
       <a href={`mailto:${email}`} className={`font-sans font-normal text-[15px] leading-[24px] break-all ${LINK}`}>
         {email}
       </a>
@@ -135,11 +135,11 @@ export default function ContactPage() {
                           <span className="block font-sans font-normal text-[15px] leading-[24px] text-black">
                             {link.label}
                           </span>
-                          <span className="block font-sans font-light text-[13px] leading-[21px] text-[#909090]">
+                          <span className="block font-sans font-light text-[13px] leading-[21px] text-[#6F6F6F]">
                             {link.description}
                           </span>
                         </span>
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true" className="shrink-0 text-[#909090] group-hover:text-black group-hover:translate-x-0.5 transition-all duration-200">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true" className="shrink-0 text-[#6F6F6F] group-hover:text-black group-hover:translate-x-0.5 transition-all duration-200">
                           <path d="M5 12h14M13 6l6 6-6 6" />
                         </svg>
                       </Link>
@@ -165,7 +165,7 @@ export default function ContactPage() {
                   <br />
                   India
                 </address>
-                <p className="font-sans font-light text-[13px] leading-[21px] text-[#909090] mt-3">
+                <p className="font-sans font-light text-[13px] leading-[21px] text-[#6F6F6F] mt-3">
                   This is our registered address, not a returns address. Please raise a return before sending anything
                   back.
                 </p>

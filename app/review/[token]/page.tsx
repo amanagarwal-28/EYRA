@@ -61,7 +61,7 @@ export default async function ReviewLinkPage({
       ) : (
         <>
           <div className="mb-8">
-            <p className="font-sans text-[11px] uppercase tracking-[0.24em] text-[#909090]">Order #{session.order_number}</p>
+            <p className="font-sans text-[11px] uppercase tracking-[0.24em] text-[#6F6F6F]">Order #{session.order_number}</p>
             <h1 className="mt-2 font-display text-[clamp(2.2rem,6vw,3rem)] font-light leading-[1.05] text-black">
               {session.first_name ? `How is it, ${session.first_name}?` : "How are you finding it?"}
             </h1>

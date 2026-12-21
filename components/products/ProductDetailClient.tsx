@@ -586,7 +586,7 @@ export function ProductDetailClient({
                       {reviewSummary.average.toFixed(1)}/5
                     </span>
                     <Stars value={reviewSummary.average} size={16} />
-                    <span className="ml-2 font-sans font-normal text-[13px] text-[#909090] group-hover:text-black group-hover:underline underline-offset-2">
+                    <span className="ml-2 font-sans font-normal text-[13px] text-[#6F6F6F] group-hover:text-black group-hover:underline underline-offset-2">
                       ({reviewSummary.count} {reviewSummary.count === 1 ? "review" : "reviews"})
                     </span>
                   </a>
@@ -597,7 +597,7 @@ export function ProductDetailClient({
                   <span className="font-sans font-medium text-[22px] sm:text-[24px] leading-[30px] sm:leading-[36px] text-black">
                     ₹{shownPrice.toLocaleString("en-IN")}
                   </span>
-                  <span className="font-sans font-normal text-[15px] sm:text-[18px] leading-[22px] sm:leading-[28px] text-[#A3A3A3] line-through">
+                  <span className="font-sans font-normal text-[15px] sm:text-[18px] leading-[22px] sm:leading-[28px] text-[#6F6F6F] line-through">
                     ₹{shownOriginal.toLocaleString("en-IN")}
                   </span>
                   {percentOff > 0 && (
@@ -614,7 +614,7 @@ export function ProductDetailClient({
                     {pairSavingTotal > 0 && ` · You save ₹${pairSavingTotal.toLocaleString("en-IN")}`}
                   </p>
                 )}
-                <p className="font-sans font-normal text-[12px] sm:text-[13px] leading-[18px] sm:leading-[20px] text-[#9A9A9A]">
+                <p className="font-sans font-normal text-[12px] sm:text-[13px] leading-[18px] sm:leading-[20px] text-[#6F6F6F]">
                   Inclusive of all taxes
                 </p>
               </div>
@@ -729,7 +729,7 @@ export function ProductDetailClient({
                     })}
                   </div>
                   {sizeOpts.some((o) => !o.inStock) && (
-                    <p className="font-sans font-normal text-[12px] text-[#909090]">Crossed-out sizes are sold out.</p>
+                    <p className="font-sans font-normal text-[12px] text-[#6F6F6F]">Crossed-out sizes are sold out.</p>
                   )}
                   {sizeRequiredError && (
                     <p role="alert" className="font-sans font-normal text-[13px] text-[#D93025]">
@@ -766,7 +766,7 @@ export function ProductDetailClient({
                   </button>
                 </div>
                 {maxQuantity !== null && maxQuantity <= 5 && (
-                  <p className="font-sans font-normal text-[12px] text-[#909090]">
+                  <p className="font-sans font-normal text-[12px] text-[#6F6F6F]">
                     {maxQuantity === 0
                       ? "Sold out"
                       : isPairPack

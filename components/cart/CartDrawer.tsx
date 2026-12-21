@@ -73,7 +73,7 @@ export function CartDrawer() {
         <div className="flex items-center justify-between px-5 pb-3 pt-3 sm:px-7 sm:pt-6 lg:px-10 lg:pt-8">
           <h2 className="font-display text-[28px] font-medium leading-none text-black">
             Your bag
-            <span className="ml-2 font-sans text-[13px] font-normal text-[#909090]">
+            <span className="ml-2 font-sans text-[13px] font-normal text-[#6F6F6F]">
               {totals.quantity} {totals.quantity === 1 ? "piece" : "pieces"}
             </span>
           </h2>
@@ -228,7 +228,7 @@ function DrawerLine({ item }: { item: CartItem }) {
         <Link href={`/products/${item.product.id}`} className="block truncate font-sans text-[14px] font-medium text-black hover:underline">
           {item.product.name}
         </Link>
-        {detail && <p className="mt-0.5 font-sans text-[12px] text-[#909090]">{detail}</p>}
+        {detail && <p className="mt-0.5 font-sans text-[12px] text-[#6F6F6F]">{detail}</p>}
         <div className="mt-2.5 inline-flex h-[30px] items-center rounded-full border border-[#DADADA]">
           <button
             type="button"
@@ -294,7 +294,7 @@ function Suggestions({ inBag }: { inBag: string[] }) {
 
   return (
     <section className="px-5 pb-5 pt-5 sm:px-7 lg:px-10 lg:pb-7 lg:pt-6" aria-label="Pairs well with">
-      <h3 className="mb-3 font-sans text-[11px] font-medium uppercase tracking-[0.22em] text-[#909090]">Pairs well with</h3>
+      <h3 className="mb-3 font-sans text-[11px] font-medium uppercase tracking-[0.22em] text-[#6F6F6F]">Pairs well with</h3>
       <ul className="grid grid-cols-1 gap-2.5 min-[380px]:grid-cols-2">
         {products.map((product) => {
           const direct = !product.needsChoice && product.variantId;

@@ -114,7 +114,7 @@ export function PayuStatus() {
       {view.kind === "waiting" && !gaveUp && <Spinner />}
 
       {paymentId && (
-        <p className="font-sans text-[13px] text-[#909090]">
+        <p className="font-sans text-[13px] text-[#6F6F6F]">
           PayU payment ID: <span className="text-[#626262] break-all" data-testid="payu-payment-id">{paymentId}</span>
         </p>
       )}
@@ -146,7 +146,7 @@ export function PayuStatus() {
       </div>
 
       {(view.kind === "failed" || view.kind === "cancelled") && (
-        <p className="font-sans text-[13px] text-[#909090] max-w-[420px]">
+        <p className="font-sans text-[13px] text-[#6F6F6F] max-w-[420px]">
           Your cart is saved. You choose how to pay next: PayU again, Razorpay, or Cash on Delivery where it&apos;s available.
         </p>
       )}

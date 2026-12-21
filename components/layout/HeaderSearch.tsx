@@ -91,9 +91,9 @@ export function HeaderSearch({ onClose }: { onClose: () => void }) {
 
         {typed && (
           <div className="mt-3 max-h-[60vh] overflow-y-auto" aria-live="polite">
-            {loading && <p className="py-3 font-sans text-[13px] text-[#909090]">Searching…</p>}
+            {loading && <p className="py-3 font-sans text-[13px] text-[#6F6F6F]">Searching…</p>}
             {failed && !current && (
-              <p className="py-3 font-sans text-[13px] text-[#909090]">
+              <p className="py-3 font-sans text-[13px] text-[#6F6F6F]">
                 Search is unavailable right now. Press Enter to see all products.
               </p>
             )}
@@ -103,7 +103,7 @@ export function HeaderSearch({ onClose }: { onClose: () => void }) {
             {current && current.suggestions.length > 0 && (
               <>
                 {current.mode !== "exact" && (
-                  <p className="pb-2 font-sans text-[12px] text-[#909090]">
+                  <p className="pb-2 font-sans text-[12px] text-[#6F6F6F]">
                     {current.mode === "corrected" && current.correctedQuery
                       ? `Showing results for “${current.correctedQuery}”`
                       : current.mode === "closest"

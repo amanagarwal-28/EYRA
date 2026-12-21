@@ -242,7 +242,7 @@ export default function ReturnRequestForm({ orderId, orderNumber, items, canRetu
             );
           })}
         </div>
-        <p className="font-sans text-[12px] leading-relaxed text-[#909090]" data-testid="request-terms">
+        <p className="font-sans text-[12px] leading-relaxed text-[#6F6F6F]" data-testid="request-terms">
           {isExchange
             ? `There is no fee for an exchange. If your new piece costs more, you pay only the difference by a secure payment link before we book the pickup. If it costs less, the difference is added to your wallet. Open for ${EXCHANGE_WINDOW_DAYS} days after delivery.`
             : `A return is paid back as EYRA store credit, valid for ${walletCreditMonths} months: what you paid for the item, less a flat ${formatRupees(REVERSE_LOGISTICS_FEE)} reverse logistics fee (GST included; no fee at all for a damaged or defective item). There are no cash refunds on delivered items. Open for ${RETURN_WINDOW_DAYS} days after delivery.`}
@@ -286,7 +286,7 @@ export default function ReturnRequestForm({ orderId, orderNumber, items, canRetu
               )}
               <div className="min-w-0 flex-1">
                 <p className="truncate font-sans text-[14px] text-black">{item.title}</p>
-                <p className="font-sans text-[12px] text-[#909090]">
+                <p className="font-sans text-[12px] text-[#6F6F6F]">
                   {unavailable ? "Already in a request" : `${formatRupees(item.unitPrice)} each`}
                 </p>
               </div>
@@ -386,7 +386,7 @@ export default function ReturnRequestForm({ orderId, orderNumber, items, canRetu
 
       <div className="flex flex-col gap-2">
         <label htmlFor="note" className="font-sans text-[12px] font-medium uppercase tracking-wider text-[#626262]">
-          Anything we should know? <span className="normal-case text-[#909090]">(optional)</span>
+          Anything we should know? <span className="normal-case text-[#6F6F6F]">(optional)</span>
         </label>
         <textarea
           id="note"

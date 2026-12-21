@@ -39,12 +39,12 @@ const clerkAppearance = {
     navbarButtonActive: "text-black bg-[#EBEBEB] font-medium",
     // Page header
     headerTitle: "font-sans font-medium text-[18px] text-black",
-    headerSubtitle: "font-sans font-normal text-[13px] text-[#909090]",
+    headerSubtitle: "font-sans font-normal text-[13px] text-[#6F6F6F]",
     // Form inputs
     formFieldInput:
       "border border-[#E1E1E1] focus:border-[#AAAAAA] rounded-2xl bg-white font-sans text-[14px] text-[#3d3d3d] outline-none transition-colors duration-150 h-[44px] px-4",
     formFieldLabel: "font-sans font-normal text-[13px] text-[#5D5D5D]",
-    formFieldHintText: "font-sans text-[12px] text-[#909090]",
+    formFieldHintText: "font-sans text-[12px] text-[#6F6F6F]",
     formFieldErrorText: "font-sans text-[12px] text-[#D93025]",
     // Primary action buttons
     formButtonPrimary:
@@ -56,7 +56,7 @@ const clerkAppearance = {
     badge: "font-sans text-[11px] rounded-full",
     // Section dividers
     dividerLine: "bg-[#F0F0F0]",
-    dividerText: "font-sans text-[12px] text-[#909090]",
+    dividerText: "font-sans text-[12px] text-[#6F6F6F]",
     // Avatar
     avatarBox: "rounded-2xl",
     // Profile image upload
@@ -72,7 +72,7 @@ export default function AccountPage() {
 
       {/* Header */}
       <div className="mb-8">
-        <p className="font-sans font-light tracking-[0.3em] uppercase text-[0.78rem] text-[#909090] mb-1">
+        <p className="font-sans font-light tracking-[0.3em] uppercase text-[0.78rem] text-[#6F6F6F] mb-1">
           Account
         </p>
         <h1 className="font-sans font-medium text-[26px] text-black">Profile Settings</h1>

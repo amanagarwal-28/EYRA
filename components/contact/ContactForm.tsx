@@ -200,7 +200,7 @@ export function ContactForm() {
           ) : (
             <span />
           )}
-          <span className="font-sans font-light text-[13px] text-[#909090] shrink-0">
+          <span className="font-sans font-light text-[13px] text-[#6F6F6F] shrink-0">
             {message.trim().length}/2000
           </span>
         </div>

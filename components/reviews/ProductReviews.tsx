@@ -98,7 +98,7 @@ export function ProductReviews({ handle, initial }: { handle: string; initial: P
                   );
                 })}
               </ul>
-              <p className="mt-6 flex items-start gap-2 font-sans text-[12px] leading-[18px] text-[#909090]">
+              <p className="mt-6 flex items-start gap-2 font-sans text-[12px] leading-[18px] text-[#6F6F6F]">
                 <BadgeCheck size={15} strokeWidth={1.5} className="mt-px flex-shrink-0 text-black" aria-hidden="true" />
                 Every review is from a verified purchase and checked before it appears. Negative reviews are published too.
               </p>
@@ -108,7 +108,7 @@ export function ProductReviews({ handle, initial }: { handle: string; initial: P
             <div className="min-w-0">
               {gallery.length > 0 && (
                 <div className="mb-8">
-                  <h3 className="mb-3 font-sans text-[11px] font-medium uppercase tracking-[0.22em] text-[#909090]">Customer photos</h3>
+                  <h3 className="mb-3 font-sans text-[11px] font-medium uppercase tracking-[0.22em] text-[#6F6F6F]">Customer photos</h3>
                   <ul className="flex gap-2 overflow-x-auto pb-1">
                     {gallery.slice(0, 12).map((photo, index) => (
                       <li key={photo.id} className="flex-shrink-0">
@@ -170,7 +170,7 @@ export function ProductReviews({ handle, initial }: { handle: string; initial: P
                         ))}
                       </ul>
                     )}
-                    <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-[12px] text-[#909090]">
+                    <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-[12px] text-[#6F6F6F]">
                       <span className="text-[#4D4D4D]">{review.display_name}</span>
                       {review.verified_purchase && (
                         <span className="inline-flex items-center gap-1 text-black">

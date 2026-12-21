@@ -11,7 +11,7 @@ export async function ProductCatalogue() {
 
   return (
     <section aria-labelledby="home-catalogue-heading" className="bg-white pt-16 sm:pt-24">
-      <ProductsClient products={products} headingLevel="h2" headingId="home-catalogue-heading" />
+      <ProductsClient products={products} eagerImages={0} headingLevel="h2" headingId="home-catalogue-heading" />
     </section>
   );
 }

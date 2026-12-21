@@ -75,7 +75,7 @@ export function CartClient() {
           <line x1="3" y1="6" x2="21" y2="6" />
           <path d="M16 10a4 4 0 0 1-8 0" />
         </svg>
-        <p className="font-sans font-normal text-[20px] text-[#909090]">Your cart is empty</p>
+        <h1 className="font-sans font-normal text-[20px] text-[#6F6F6F]">Your cart is empty</h1>
         <Link
           href="/products"
           className="px-8 py-[14px] bg-black text-white font-sans font-medium text-[16px] rounded-full hover:bg-[#1a1a1a] transition-colors duration-200"
@@ -142,10 +142,10 @@ export function CartClient() {
                         {item.product.name}
                       </p>
                       {item.size && (
-                        <p className="font-sans font-normal text-[12px] sm:text-[13px] text-[#909090]">Size: {item.size}</p>
+                        <p className="font-sans font-normal text-[12px] sm:text-[13px] text-[#6F6F6F]">Size: {item.size}</p>
                       )}
                       {item.variantLabel && (
-                        <p className="font-sans font-normal text-[12px] sm:text-[13px] text-[#909090]">{item.variantLabel}</p>
+                        <p className="font-sans font-normal text-[12px] sm:text-[13px] text-[#6F6F6F]">{item.variantLabel}</p>
                       )}
 
                       {/* Price row */}
@@ -154,7 +154,7 @@ export function CartClient() {
                           ₹{item.unitPrice.toLocaleString("en-IN")}
                         </span>
                         {discountPct > 0 && (
-                          <span className="font-sans font-normal text-[13px] sm:text-[15px] text-[#AAAAAA] line-through">
+                          <span className="font-sans font-normal text-[13px] sm:text-[15px] text-[#6F6F6F] line-through">
                             ₹{item.originalUnitPrice.toLocaleString("en-IN")}
                           </span>
                         )}
@@ -266,14 +266,14 @@ export function CartClient() {
               )}
             </div>
             {!totals.isEstimate && (
-              <p className="font-sans text-[12px] text-[#909090] -mt-1">
+              <p className="font-sans text-[12px] text-[#6F6F6F] -mt-1">
                 Cash on Delivery adds {rupees(COD_CHARGE)}. You choose at checkout.
               </p>
             )}
           </div>
 
           {totals.isEstimate && (
-            <p className="font-sans text-[11px] text-[#909090]">
+            <p className="font-sans text-[11px] text-[#6F6F6F]">
               Delivery calculated at checkout.
             </p>
           )}
@@ -292,7 +292,7 @@ export function CartClient() {
               ₹{totals.total.toLocaleString("en-IN")}
             </span>
           </div>
-          <p className="font-sans text-[12px] text-[#909090] -mt-2 text-right">
+          <p className="font-sans text-[12px] text-[#6F6F6F] -mt-2 text-right">
             Inclusive of all taxes
           </p>
 

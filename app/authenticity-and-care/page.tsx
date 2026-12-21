@@ -132,7 +132,7 @@ export default function AuthenticityAndCarePage() {
             {CARE.map((group, i) => (
               <FadeIn key={group.title} delay={i * 80}>
                 <div className="border-t border-black pt-5">
-                  <p className="font-sans font-normal text-[0.68rem] tracking-[0.24em] uppercase text-[#909090] mb-2">
+                  <p className="font-sans font-normal text-[0.68rem] tracking-[0.24em] uppercase text-[#6F6F6F] mb-2">
                     0{i + 1}
                   </p>
                   <h3 className="font-sans font-medium text-[17px] leading-[26px] text-black mb-4">{group.title}</h3>
