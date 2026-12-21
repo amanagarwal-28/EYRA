@@ -115,12 +115,18 @@ export function ProductsClient({
   products,
   initialQuery = "",
   eagerImages = 4,
+  headingLevel = "h1",
+  headingId,
 }: {
   products: Product[];
   initialQuery?: string;
   /** Cards whose main photo loads at once: the first row. 0 when the grid starts below the fold. */
   eagerImages?: number;
+  /** h2 when embedded in a page that already has its own h1, such as the homepage. */
+  headingLevel?: "h1" | "h2";
+  headingId?: string;
 }) {
+  const Heading = headingLevel;
   const [selectedTypes, setSelectedTypes] = useState<ProductType[]>([]);
   const [selectedAudiences, setSelectedAudiences] = useState<Audience[]>([]);
   const [priceRange, setPriceRange] = useState<PriceRange>("all");
@@ -233,9 +239,9 @@ export function ProductsClient({
 
       {/* Page title */}
       <div className="py-5">
-        <h1 className="font-sans font-normal text-[28px] leading-[42px] text-black">
+        <Heading id={headingId} className="font-sans font-normal text-[28px] leading-[42px] text-black">
           All Products ({filtered.length} results)
-        </h1>
+        </Heading>
         {searchNotice && (
           <p role="status" className="mt-1 font-sans font-normal text-[14px] text-[#626262]">
             {searchNotice}
@@ -333,7 +339,7 @@ export function ProductsClient({
           </div>
         ) : (
           <>
-            <h2 className="sr-only">Products</h2>
+            {headingLevel === "h1" && <h2 className="sr-only">Products</h2>}
             <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
               {filtered.map((product, i) => (
                 <div key={product.id}>
