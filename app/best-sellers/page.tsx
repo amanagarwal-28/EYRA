@@ -47,7 +47,7 @@ export default async function BestSellersPage() {
             </Link>
           </div>
 
-          <ProductGrid products={products} />
+          <ProductGrid eagerImages={4} heading="Products" products={products} />
         </div>
       </section>
 

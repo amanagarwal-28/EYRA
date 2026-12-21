@@ -102,7 +102,7 @@ export function InvoiceBody({ view }: { view: InvoiceView }) {
     {/* Bill to / Place of supply */}
     <div className={`grid gap-8 mb-8 pb-8 border-b border-[#E1E1E1] ${isTaxInvoice ? "grid-cols-2" : "grid-cols-1"}`}>
       <div>
-        <p className="font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] mb-2">
+        <p className="font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] mb-2">
           Bill To
         </p>
         <p className="font-sans text-[14px] text-black leading-[22px]">
@@ -119,13 +119,13 @@ export function InvoiceBody({ view }: { view: InvoiceView }) {
       </div>
       {view.supply && (
       <div>
-        <p className="font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] mb-2">
+        <p className="font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] mb-2">
           Place of Supply
         </p>
         <p className="font-sans text-[14px] text-black leading-[22px]">
           {view.supply.state} ({view.supply.stateCode})
         </p>
-        <p className="font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] mt-4 mb-2">
+        <p className="font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] mt-4 mb-2">
           Tax Type
         </p>
         <p className="font-sans text-[14px] text-black">{view.supply.taxType}</p>
@@ -137,27 +137,27 @@ export function InvoiceBody({ view }: { view: InvoiceView }) {
     <table className="w-full mb-8 border-collapse">
       <thead>
         <tr className="border-b border-[#E1E1E1]">
-          <th className="text-left font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+          <th className="text-left font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
             Description
           </th>
           {isTaxInvoice && (
-            <th className="text-left font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+            <th className="text-left font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
               HSN / SAC
             </th>
           )}
-          <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+          <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
             Qty
           </th>
-          <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+          <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
             Unit Price
             <span className="block normal-case tracking-normal text-[10px] font-normal">incl. all taxes</span>
           </th>
           {view.hasDiscount && (
-            <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+            <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
               Discount
             </th>
           )}
-          <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+          <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
             Amount
             <span className="block normal-case tracking-normal text-[10px] font-normal">incl. all taxes</span>
           </th>
@@ -192,27 +192,27 @@ export function InvoiceBody({ view }: { view: InvoiceView }) {
       <table className="w-full mb-8 border-collapse">
         <thead>
           <tr className="border-b border-[#E1E1E1]">
-            <th className="text-left font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+            <th className="text-left font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
               Tax summary
             </th>
-            <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+            <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
               Taxable value
             </th>
             {view.supply?.taxType.startsWith("IGST") ? (
-              <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+              <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
                 IGST
               </th>
             ) : (
               <>
-                <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+                <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
                   CGST
                 </th>
-                <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+                <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
                   SGST
                 </th>
               </>
             )}
-            <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#909090] pb-3">
+            <th className="text-right font-sans font-medium text-[11px] uppercase tracking-wide text-[#6F6F6F] pb-3">
               Total GST
             </th>
           </tr>
@@ -250,7 +250,7 @@ export function InvoiceBody({ view }: { view: InvoiceView }) {
           <span className="text-black">{view.totalLabel}</span>
           <span className="text-black">{formatAmount(view.total)}</span>
         </div>
-        <p className="text-right font-sans text-[11px] text-[#909090] -mt-1">Inclusive of all taxes</p>
+        <p className="text-right font-sans text-[11px] text-[#6F6F6F] -mt-1">Inclusive of all taxes</p>
         {view.walletCredit !== null && (
           <>
             <div className="flex justify-between font-sans text-[14px]">
@@ -261,13 +261,13 @@ export function InvoiceBody({ view }: { view: InvoiceView }) {
               <span className="text-black">Balance payable</span>
               <span className="text-black">{formatAmount(view.balancePayable ?? 0)}</span>
             </div>
-            <p className="text-right font-sans text-[11px] text-[#909090] -mt-1">Inclusive of all taxes</p>
+            <p className="text-right font-sans text-[11px] text-[#6F6F6F] -mt-1">Inclusive of all taxes</p>
           </>
         )}
       </div>
     </div>
 
-    <p className="font-sans text-[11px] text-[#909090] mt-10 pt-6 border-t border-[#E1E1E1]">
+    <p className="font-sans text-[11px] text-[#6F6F6F] mt-10 pt-6 border-t border-[#E1E1E1]">
       {view.footnote}
       {view.bisLine && (
         <>

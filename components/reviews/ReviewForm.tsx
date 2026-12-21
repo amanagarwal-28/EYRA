@@ -138,7 +138,7 @@ export function ReviewForm({
           {rated.length === 1 ? "Your review has" : "Your reviews have"} been sent. We check every review before it appears on the product
           page, usually within a day, with a Verified purchase badge.
         </p>
-        <p className="font-sans text-[13px] leading-[20px] text-[#909090]">
+        <p className="font-sans text-[13px] leading-[20px] text-[#6F6F6F]">
           {mode === "link"
             ? "To change a review later, sign in and open this order under My orders."
             : "You can come back to this order to change your review at any time."}
@@ -163,7 +163,7 @@ export function ReviewForm({
               </div>
               <div className="min-w-0">
                 <h2 className="font-sans text-[16px] font-medium leading-[22px] text-black">{item.title}</h2>
-                {item.variant && <p className="font-sans text-[13px] text-[#909090]">{item.variant}</p>}
+                {item.variant && <p className="font-sans text-[13px] text-[#6F6F6F]">{item.variant}</p>}
                 {item.review && (
                   <p className="mt-1 font-sans text-[12px] text-[#626262]">
                     {item.review.status === "approved"
@@ -184,7 +184,7 @@ export function ReviewForm({
               <div className="mt-4 flex flex-col gap-3">
                 <label className="flex flex-col gap-1.5">
                   <span className="font-sans text-[13px] font-medium text-black">
-                    Title <span className="font-normal text-[#909090]">(optional)</span>
+                    Title <span className="font-normal text-[#6F6F6F]">(optional)</span>
                   </span>
                   <input
                     value={d.title}
@@ -206,14 +206,14 @@ export function ReviewForm({
                     className="resize-y rounded-xl border border-[#D6D6D6] px-3.5 py-3 font-sans text-[15px] leading-[22px] text-black placeholder:text-[#A2A2A2] focus:border-black focus:outline-none"
                   />
                 </label>
-                  <span className="self-end font-sans text-[11px] text-[#909090] tabular-nums" aria-live="polite">
+                  <span className="self-end font-sans text-[11px] text-[#6F6F6F] tabular-nums" aria-live="polite">
                     {d.body.trim().length}/{REVIEW_LIMITS.bodyMax}
                   </span>
                 </div>
 
                 <div>
                   <span className="font-sans text-[13px] font-medium text-black">
-                    Photos <span className="font-normal text-[#909090]">(optional, up to {REVIEW_LIMITS.photosPerReview})</span>
+                    Photos <span className="font-normal text-[#6F6F6F]">(optional, up to {REVIEW_LIMITS.photosPerReview})</span>
                   </span>
                   <div className="mt-2 flex flex-wrap gap-2">
                     {d.photos.map((photo) => (
@@ -274,7 +274,7 @@ export function ReviewForm({
           Website
           <input tabIndex={-1} autoComplete="off" value={website} onChange={(e) => setWebsite(e.target.value)} />
         </label>
-        <p className="mt-3 font-sans text-[12px] leading-[18px] text-[#909090]">
+        <p className="mt-3 font-sans text-[12px] leading-[18px] text-[#6F6F6F]">
           Reviews are checked before they appear and shown with a Verified purchase badge. We publish honest reviews, good or bad, and never
           remove one for being negative. See our{" "}
           <Link href="/review-policy" className="underline underline-offset-2 hover:text-black">

@@ -284,9 +284,9 @@ function TrackingTimeline({
                 </p>
                 <div className="flex items-center gap-3 mt-0.5 flex-wrap">
                   {a.location && (
-                    <span className="font-sans text-[11px] text-[#909090]">{a.location}</span>
+                    <span className="font-sans text-[11px] text-[#6F6F6F]">{a.location}</span>
                   )}
-                  <span className="font-sans text-[11px] text-[#AAAAAA]">{a.date}</span>
+                  <span className="font-sans text-[11px] text-[#6F6F6F]">{a.date}</span>
                 </div>
               </div>
             </div>
@@ -294,7 +294,7 @@ function TrackingTimeline({
         </div>
       ) : (
         <div className="px-5 py-6 text-center">
-          <p className="font-sans text-[13px] text-[#909090]">
+          <p className="font-sans text-[13px] text-[#6F6F6F]">
             {recordedStatusNote(recordedStatus, recordedAt) ?? "Tracking details will appear once the parcel is handed to the courier."}
           </p>
         </div>
@@ -368,7 +368,7 @@ export default async function OrderDetailPage({
       {/* Order title + status */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-8">
         <div>
-          <p className="font-sans font-light tracking-[0.3em] uppercase text-[0.78rem] text-[#909090] mb-0.5">
+          <p className="font-sans font-light tracking-[0.3em] uppercase text-[0.78rem] text-[#6F6F6F] mb-0.5">
             Order
           </p>
           <h1 className="font-sans font-medium text-[24px] text-black flex items-center gap-3 flex-wrap">
@@ -379,7 +379,7 @@ export default async function OrderDetailPage({
               </span>
             )}
           </h1>
-          <p className="font-sans text-[13px] text-[#909090] mt-0.5">
+          <p className="font-sans text-[13px] text-[#6F6F6F] mt-0.5">
             Placed {formatDate(order.created_at)}
           </p>
         </div>
@@ -443,7 +443,7 @@ export default async function OrderDetailPage({
             <div className="rounded-2xl border border-[#E1E1E1] px-5 py-4 flex flex-wrap items-center justify-between gap-3">
               <div>
                 <p className="font-sans font-medium text-[14px] text-black">How are you finding it?</p>
-                <p className="font-sans text-[13px] text-[#909090]">Rate your pieces, add photos, or change a review you left.</p>
+                <p className="font-sans text-[13px] text-[#6F6F6F]">Rate your pieces, add photos, or change a review you left.</p>
               </div>
               <Link
                 href={`/orders/${order.id}/review`}
@@ -471,7 +471,7 @@ export default async function OrderDetailPage({
                 )}
               </div>
               {requests.length === 0 ? (
-                <p className="px-5 py-4 font-sans text-[13px] text-[#909090]">
+                <p className="px-5 py-4 font-sans text-[13px] text-[#6F6F6F]">
                   No requests for this order yet.
                 </p>
               ) : (
@@ -496,7 +496,7 @@ export default async function OrderDetailPage({
                           {STATUS_LABELS[request.status as ReturnRequestStatus] ?? request.status}
                         </span>
                       </div>
-                      <p className="mt-1 font-sans text-[12px] text-[#909090]">
+                      <p className="mt-1 font-sans text-[12px] text-[#6F6F6F]">
                         {request.items.map((item) => `${item.quantity} × ${item.title}`).join(", ")}
                       </p>
                       {request.exchange?.replacementTitle && (
@@ -585,7 +585,7 @@ export default async function OrderDetailPage({
                   <div key={note.id} className="flex items-center justify-between gap-3 px-5 py-4">
                     <div>
                       <p className="font-sans text-[14px] text-black">{note.number}</p>
-                      <p className="font-sans text-[12px] text-[#909090]">
+                      <p className="font-sans text-[12px] text-[#6F6F6F]">
                         Against invoice {note.originalInvoiceNumber} · {formatRupees(note.total)}
                       </p>
                     </div>
@@ -634,9 +634,9 @@ export default async function OrderDetailPage({
                       {item.title}
                     </p>
                     {item.variant_title && item.variant_title !== "Default Title" && item.variant_title !== item.title && (
-                      <p className="font-sans text-[12px] text-[#909090] mt-0.5">{item.variant_title}</p>
+                      <p className="font-sans text-[12px] text-[#6F6F6F] mt-0.5">{item.variant_title}</p>
                     )}
-                    <p className="font-sans text-[12px] text-[#909090] mt-0.5">
+                    <p className="font-sans text-[12px] text-[#6F6F6F] mt-0.5">
                       Qty: {item.quantity}
                     </p>
                   </div>
@@ -730,7 +730,7 @@ export default async function OrderDetailPage({
               </p>
               <p className="font-mono font-medium text-[14px] text-black">{awbCode}</p>
               {courierName && (
-                <p className="font-sans text-[12px] text-[#909090] mt-0.5">via {courierName}</p>
+                <p className="font-sans text-[12px] text-[#6F6F6F] mt-0.5">via {courierName}</p>
               )}
             </div>
           )}

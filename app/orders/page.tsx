@@ -138,7 +138,7 @@ export default async function OrdersPage() {
 
       {/* Header */}
       <div className="mb-8">
-        <p className="font-sans font-light tracking-[0.3em] uppercase text-[0.78rem] text-[#909090] mb-1">
+        <p className="font-sans font-light tracking-[0.3em] uppercase text-[0.78rem] text-[#6F6F6F] mb-1">
           Account
         </p>
         <h1 className="font-sans font-medium text-[26px] text-black">My Orders</h1>
@@ -156,7 +156,7 @@ export default async function OrdersPage() {
           </div>
           <div>
             <p className="font-sans font-medium text-[18px] text-black mb-1">No orders yet</p>
-            <p className="font-sans font-normal text-[14px] text-[#909090]">
+            <p className="font-sans font-normal text-[14px] text-[#6F6F6F]">
               Your completed orders will appear here.
             </p>
           </div>
@@ -188,7 +188,7 @@ export default async function OrdersPage() {
                     {view.progress && <FulfillmentBadge label={view.progress.label} isDone={view.progress.done} />}
                   </div>
                   <div className="flex items-center gap-4">
-                    <span className="font-sans font-normal text-[13px] text-[#909090]">
+                    <span className="font-sans font-normal text-[13px] text-[#6F6F6F]">
                       {formatDate(order.created_at)}
                     </span>
                     <span className="font-sans font-semibold text-[16px] text-black">

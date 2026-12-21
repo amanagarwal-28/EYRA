@@ -21,7 +21,7 @@ export function HeroSection() {
       <div className="max-w-screen-xl mx-auto px-6 lg:px-16 pt-10 sm:pt-14 lg:pt-16 pb-8 sm:pb-10 text-center">
         <h1 className="font-display font-light leading-[1.1] sm:leading-[1.05] tracking-[-0.01em] text-balance text-[clamp(2.1rem,7.5vw,7.5rem)] text-jet whitespace-nowrap sm:whitespace-normal">
           Timeless{" "}
-          <span className="italic text-pearl">Silver.</span>
+          <span className="italic text-stone">Silver.</span>
           {/* Forced break at every size so the heading is always two lines. */}
           <br />
           Modern Expression.

@@ -27,7 +27,7 @@ export default function NotFound() {
         <h1 className="font-display font-light italic text-[clamp(1.75rem,3vw,2.5rem)] text-black">
           Page Not Found
         </h1>
-        <p className="font-sans font-normal text-[16px] text-[#909090] max-w-[420px]">
+        <p className="font-sans font-normal text-[16px] text-[#6F6F6F] max-w-[420px]">
           The page you&apos;re looking for doesn&apos;t exist or may have moved.
         </p>
       </div>

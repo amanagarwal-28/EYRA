@@ -113,7 +113,7 @@ export default function CraftsmanshipPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <FadeIn>
               <div className="max-w-[520px]">
-                <p className="font-sans font-normal text-[0.7rem] tracking-[0.28em] uppercase text-[#909090] mb-4">
+                <p className="font-sans font-normal text-[0.7rem] tracking-[0.28em] uppercase text-[#6F6F6F] mb-4">
                   Care
                 </p>
                 <h2 className="font-display font-light italic text-[clamp(1.85rem,3.5vw,2.75rem)] leading-[1.15] text-black mb-6">

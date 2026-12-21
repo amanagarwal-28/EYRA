@@ -317,7 +317,7 @@ export function SupportClient({ copy }: { copy: SupportCopy }) {
                       onChange={handleChange}
                       onBlur={handleBlur}
                       className={`${inputClass(errors.category, touched.category)} appearance-none pr-10 ${
-                        !fields.category ? "text-[#909090]" : "text-[#3D3D3D]"
+                        !fields.category ? "text-[#6F6F6F]" : "text-[#3D3D3D]"
                       }`}
                     >
                       <option value="" disabled>
@@ -363,7 +363,7 @@ export function SupportClient({ copy }: { copy: SupportCopy }) {
                     <FieldError message={touched.message ? errors.message : undefined} />
                     <span
                       className={`text-[12px] ml-auto flex-shrink-0 ${
-                        fields.message.trim().length >= 20 ? "text-[#909090]" : "text-[#BBBBBB]"
+                        fields.message.trim().length >= 20 ? "text-[#6F6F6F]" : "text-[#BBBBBB]"
                       }`}
                     >
                       {fields.message.trim().length}/20
@@ -452,7 +452,7 @@ export function SupportClient({ copy }: { copy: SupportCopy }) {
               <span className="font-sans font-normal text-[20px] leading-[30px] text-[#000000] text-center">
                 9AM &ndash; 8PM
               </span>
-              <span className="font-sans font-normal text-[13px] text-[#909090] text-center">
+              <span className="font-sans font-normal text-[13px] text-[#6F6F6F] text-center">
                 All Days
               </span>
             </div>

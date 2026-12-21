@@ -117,7 +117,7 @@ export default function AboutPage() {
             {PILLARS.map((pillar, i) => (
               <FadeIn key={pillar.title} delay={i * 80}>
                 <div>
-                  <p className="font-sans font-normal text-[0.68rem] tracking-[0.24em] uppercase text-[#909090] mb-4">
+                  <p className="font-sans font-normal text-[0.68rem] tracking-[0.24em] uppercase text-[#6F6F6F] mb-4">
                     0{i + 1}
                   </p>
                   <h3 className="font-sans font-medium text-[18px] leading-[27px] text-black mb-3">

@@ -54,13 +54,13 @@ export function CollectionsGrid() {
                   // Stretched below lg: show the whole photo there, a normal tile from lg.
                   <TileImage
                     src={col.src}
-                    alt={col.label}
+                    alt=""
                     sizes="(max-width: 1024px) 100vw, 20vw"
                     stretchedClass="lg:hidden"
                     normalClass="hidden lg:block"
                   />
                 ) : (
-                  <TileImage src={col.src} alt={col.label} sizes="(max-width: 1024px) 50vw, 20vw" />
+                  <TileImage src={col.src} alt="" sizes="(max-width: 1024px) 50vw, 20vw" />
                 )}
                 <div className="absolute inset-0 bg-black/15 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/50 to-transparent px-3 pb-3 pt-10 sm:px-6 sm:pb-6 sm:pt-16">

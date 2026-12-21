@@ -56,11 +56,11 @@ export default async function ReturnPage({ params }: { params: Promise<{ id: str
   return (
     <div className="mx-auto max-w-screen-sm px-6 py-12 lg:px-10">
       <div className="mb-8 flex items-center gap-2 font-sans text-[13px]">
-        <Link href="/orders" className="text-[#909090] transition-colors duration-200 hover:text-black">
+        <Link href="/orders" className="text-[#6F6F6F] transition-colors duration-200 hover:text-black">
           My Orders
         </Link>
         <span className="text-[#CFCFCF]">/</span>
-        <Link href={`/orders/${order.id}`} className="text-[#909090] transition-colors duration-200 hover:text-black">
+        <Link href={`/orders/${order.id}`} className="text-[#6F6F6F] transition-colors duration-200 hover:text-black">
           #{order.displayId}
         </Link>
         <span className="text-[#CFCFCF]">/</span>

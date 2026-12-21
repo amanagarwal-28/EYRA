@@ -15,7 +15,7 @@ export function SectionIntro({
   return (
     <div className={`max-w-[640px] mx-auto text-center ${className}`}>
       {eyebrow && (
-        <p className="font-sans font-normal text-[0.7rem] tracking-[0.28em] uppercase text-[#909090] mb-4">
+        <p className="font-sans font-normal text-[0.7rem] tracking-[0.28em] uppercase text-[#6F6F6F] mb-4">
           {eyebrow}
         </p>
       )}

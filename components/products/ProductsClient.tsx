@@ -3,6 +3,7 @@
 import { useDeferredValue, useMemo, useState } from "react";
 import { Search, X } from "lucide-react";
 import { ProductCard } from "./ProductCard";
+import { cardImageLoading } from "./cardImageLoading";
 import { Dropdown } from "@/components/ui/Dropdown";
 import type { Audience, Product } from "./types";
 import { buildSearchIndex, searchProducts } from "@/lib/search";
@@ -113,9 +114,12 @@ function RadioRow({
 export function ProductsClient({
   products,
   initialQuery = "",
+  eagerImages = 4,
 }: {
   products: Product[];
   initialQuery?: string;
+  /** Cards whose main photo loads at once: the first row. 0 when the grid starts below the fold. */
+  eagerImages?: number;
 }) {
   const [selectedTypes, setSelectedTypes] = useState<ProductType[]>([]);
   const [selectedAudiences, setSelectedAudiences] = useState<Audience[]>([]);
@@ -205,7 +209,7 @@ export function ProductsClient({
 
       {/* Search */}
       <div className="py-5 flex items-center gap-3 max-w-[420px]">
-        <Search size={16} strokeWidth={1.5} className="text-[#909090] shrink-0" />
+        <Search size={16} strokeWidth={1.5} className="text-[#6F6F6F] shrink-0" />
         <input
           type="search"
           value={query}
@@ -218,7 +222,7 @@ export function ProductsClient({
           <button
             aria-label="Clear search"
             onClick={() => setQuery("")}
-            className="text-[#909090] hover:text-black transition-colors duration-200 shrink-0"
+            className="text-[#6F6F6F] hover:text-black transition-colors duration-200 shrink-0"
           >
             <X size={16} strokeWidth={1.5} />
           </button>
@@ -303,7 +307,7 @@ export function ProductsClient({
 
         {hasActiveFilters && (
           <button
-            className="font-sans font-light text-[12px] sm:text-[13px] text-[#909090] hover:text-black underline underline-offset-2 transition-colors duration-200 shrink-0 whitespace-nowrap"
+            className="font-sans font-light text-[12px] sm:text-[13px] text-[#6F6F6F] hover:text-black underline underline-offset-2 transition-colors duration-200 shrink-0 whitespace-nowrap"
             onClick={clearFilters}
           >
             Clear all
@@ -317,7 +321,7 @@ export function ProductsClient({
       <div className="py-8">
         {filtered.length === 0 ? (
           <div className="flex flex-col items-center justify-center py-24 gap-4">
-            <p className="font-sans font-normal text-[18px] text-[#909090] text-center">
+            <p className="font-sans font-normal text-[18px] text-[#6F6F6F] text-center">
               No products match your filters.
             </p>
             <button
@@ -328,13 +332,16 @@ export function ProductsClient({
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-            {filtered.map((product) => (
-              <div key={product.id}>
-                <ProductCard product={product} />
-              </div>
-            ))}
-          </div>
+          <>
+            <h2 className="sr-only">Products</h2>
+            <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
+              {filtered.map((product, i) => (
+                <div key={product.id}>
+                  <ProductCard product={product} imageLoading={cardImageLoading(i, eagerImages)} />
+                </div>
+              ))}
+            </div>
+          </>
         )}
       </div>
     </div>

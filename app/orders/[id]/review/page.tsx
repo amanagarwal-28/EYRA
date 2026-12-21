@@ -23,11 +23,11 @@ export default async function OrderReviewPage({ params }: { params: Promise<{ id
   return (
     <div className="mx-auto max-w-2xl px-4 py-10 sm:px-6 sm:py-12">
       <div className="mb-6 flex items-center gap-2 font-sans text-[13px]">
-        <Link href="/orders" className="text-[#909090] transition-colors hover:text-black">
+        <Link href="/orders" className="text-[#6F6F6F] transition-colors hover:text-black">
           My Orders
         </Link>
         <span className="text-[#CFCFCF]">/</span>
-        <Link href={`/orders/${id}`} className="text-[#909090] transition-colors hover:text-black">
+        <Link href={`/orders/${id}`} className="text-[#6F6F6F] transition-colors hover:text-black">
           Order {session ? `#${session.order_number}` : ""}
         </Link>
         <span className="text-[#CFCFCF]">/</span>

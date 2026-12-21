@@ -44,7 +44,7 @@ export function StatsBar() {
               )}
               <div className="text-center md:text-left">
                 <p className="font-sans font-semibold text-2xl text-jet leading-none">{stat.value}</p>
-                <p className="font-sans font-light text-base text-stone mt-1">{stat.label}</p>
+                <p className="font-sans font-light text-base text-[#6F6F6F] mt-1">{stat.label}</p>
               </div>
             </div>
           ))}

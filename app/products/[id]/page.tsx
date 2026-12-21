@@ -8,6 +8,8 @@ import { NewsletterBanner } from "@/components/home/NewsletterBanner";
 import { getProducts, getProductByHandle, getSimilarProducts } from "@/lib/medusa";
 import { storeConfig } from "@/config/storeConfig";
 import { canonical } from "@/lib/seo";
+import { productBreadcrumbs, productSchema } from "@/lib/structured-data";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { ProductReviews } from "@/components/reviews/ProductReviews";
 import { getProductReviews } from "@/lib/reviews";
 
@@ -49,24 +51,14 @@ export default async function ProductDetailPage({
   ]);
   if (!product) notFound();
   // Ratings come only from approved customer reviews; with none, no rating is shown or claimed.
-  const ratingSchema =
-    reviews && reviews.summary.count > 0
-      ? {
-          "@context": "https://schema.org",
-          "@type": "Product",
-          name: product.name,
-          aggregateRating: { "@type": "AggregateRating", ratingValue: reviews.summary.average, reviewCount: reviews.summary.count, bestRating: 5, worstRating: 1 },
-        }
-      : null;
+  const reviewSummary = reviews ? { average: reviews.summary.average, count: reviews.summary.count } : null;
 
   return (
     <>
-      {ratingSchema && (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ratingSchema).replace(/</g, "\\u003c") }} />
-      )}
+      <JsonLd data={[productSchema(product, reviewSummary), productBreadcrumbs(product)]} />
       <ProductDetailClient
         product={product}
-        reviewSummary={reviews ? { average: reviews.summary.average, count: reviews.summary.count } : null}
+        reviewSummary={reviewSummary}
         policy={{
           returnDays: storeConfig.policy.returnDays,
           exchangeDays: storeConfig.policy.exchangeDays,

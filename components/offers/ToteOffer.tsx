@@ -47,7 +47,7 @@ export function ToteLine({ className = "" }: { className?: string }) {
     <div className={`flex items-center justify-between gap-4 ${className}`}>
       <div>
         <p className="font-sans font-normal text-[15px] text-black">EYRA tote bag</p>
-        <p className="font-sans text-[12px] text-[#909090]">Complimentary · Qty: 1</p>
+        <p className="font-sans text-[12px] text-[#6F6F6F]">Complimentary · Qty: 1</p>
       </div>
       <span className="font-sans font-medium text-[15px]" style={{ color: "#47B10A" }}>
         Free

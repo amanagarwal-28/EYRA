@@ -49,7 +49,7 @@ export default async function NewArrivalsPage() {
             </Link>
           </div>
 
-          <ProductGrid products={newest} />
+          <ProductGrid eagerImages={4} heading="Products" products={newest} />
         </div>
       </section>
 

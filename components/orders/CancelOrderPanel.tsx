@@ -172,7 +172,7 @@ export default function CancelOrderPanel({ orderId, preview }: Props) {
           <div>
             <p className="font-sans text-[14px] text-black">{preview.message}</p>
             {preview.code === "shipment_created" && (
-              <p className="mt-1 font-sans text-[12px] text-[#909090]">
+              <p className="mt-1 font-sans text-[12px] text-[#6F6F6F]">
                 Once it is delivered, returns are open for {RETURN_WINDOW_DAYS} days and exchanges for {EXCHANGE_WINDOW_DAYS} days, from this page.
               </p>
             )}
@@ -199,7 +199,7 @@ export default function CancelOrderPanel({ orderId, preview }: Props) {
               // Just after an order is placed the deadline is not set yet: say so without a blank time.
               <p className="font-sans text-[14px] text-black">You can cancel this order until we start preparing it for shipping.</p>
             )}
-            <p className="mt-1 font-sans text-[12px] text-[#909090]">
+            <p className="mt-1 font-sans text-[12px] text-[#6F6F6F]">
               After that we start preparing your order for shipping, and it can no longer be cancelled.
             </p>
           </div>
@@ -254,7 +254,7 @@ export default function CancelOrderPanel({ orderId, preview }: Props) {
                   : "Your order is cancelled. No payment was taken, so there is nothing to refund."}
                 {done.wallet_used > 0 && ` The ${formatRupees(done.wallet_used)} of wallet credit you used goes back to your wallet.`}
               </p>
-              <p className="mt-3 font-sans text-[12px] text-[#909090]">We have also sent you an email.</p>
+              <p className="mt-3 font-sans text-[12px] text-[#6F6F6F]">We have also sent you an email.</p>
               <div className="mt-6 flex gap-3">
                 <button type="button" onClick={close} className="rounded-full bg-black px-7 py-3 font-sans text-[13px] text-white">
                   Done
@@ -299,7 +299,7 @@ export default function CancelOrderPanel({ orderId, preview }: Props) {
 
                 <div className="flex flex-col gap-2">
                   <label htmlFor={noteId} className="font-sans text-[12px] font-medium uppercase tracking-wider text-[#626262]">
-                    Anything else? <span className="normal-case text-[#909090]">(optional)</span>
+                    Anything else? <span className="normal-case text-[#6F6F6F]">(optional)</span>
                   </label>
                   <textarea id={noteId} rows={2} maxLength={500} value={note} onChange={(e) => setNote(e.target.value)} className={inputClass} />
                 </div>

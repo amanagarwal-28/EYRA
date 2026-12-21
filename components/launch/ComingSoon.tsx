@@ -27,9 +27,9 @@ export function ComingSoon() {
       <div className="my-10 sm:my-14 h-px w-20 bg-pewter/60" aria-hidden />
 
       <section className="flex flex-col items-center gap-8 sm:gap-10">
-        <h2 className="text-2xl sm:text-4xl font-light uppercase tracking-[0.2em] sm:tracking-[0.25em] pl-[0.2em] sm:pl-[0.25em] text-white">
+        <h1 className="text-2xl sm:text-4xl font-light uppercase tracking-[0.2em] sm:tracking-[0.25em] pl-[0.2em] sm:pl-[0.25em] text-white">
           Launching Soon
-        </h2>
+        </h1>
         <Countdown target={LAUNCH_DATE_ISO} />
         <p className="text-base sm:text-lg font-medium tracking-[0.25em] text-mist">
           01 / 01 / 2027

@@ -48,7 +48,7 @@ export default async function InvoicePage({
       <div className="flex items-center justify-between mb-8 print:hidden">
         <Link
           href={`/orders/${order.id}`}
-          className="font-sans text-[13px] text-[#909090] hover:text-black transition-colors duration-200"
+          className="font-sans text-[13px] text-[#6F6F6F] hover:text-black transition-colors duration-200"
         >
           ‹ Back to order
         </Link>
