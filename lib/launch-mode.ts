@@ -7,8 +7,8 @@
  */
 export const LAUNCH_PATH = "/launching-soon";
 
-/** 1 Jan 2027, 00:00 IST. */
-export const LAUNCH_DATE_ISO = "2027-01-01T00:00:00+05:30";
+/** 25 Jan 2027, 00:00 IST. */
+export const LAUNCH_DATE_ISO = "2027-01-25T00:00:00+05:30";
 
 export function isLaunchMode(): boolean {
   const raw = process.env.LAUNCH_MODE ?? process.env.NEXT_PUBLIC_LAUNCH_MODE;
